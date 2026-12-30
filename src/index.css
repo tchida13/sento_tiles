@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --sento-noren: #1a3b5d;
+    --sento-noren-dark: #102740;
+    --sento-wood: #d8b589;
+    --sento-wood-deep: #8c5a32;
+    --sento-kerorin: #f7c924;
+    --sento-enamel-red: #b8332a;
+    --sento-tile-cream: #f5f0e6;
+    --sento-grout: #cfc6b8;
+  }
+
+  body {
+    font-family: 'Zen Maru Gothic', 'Hiragino Maru Gothic ProN', sans-serif;
+    overflow: hidden;
+  }
+}
+
+.font-retro {
+  font-family: 'Kaisei Opti', 'YuMincho', serif;
+}
+
+.font-maru {
+  font-family: 'Zen Maru Gothic', 'Hiragino Maru Gothic ProN', sans-serif;
+}
+
+/* Showa retro subtle tile grid background */
+.bg-sento-tile {
+  background-color: #f4efe6;
+  background-image:
+    linear-gradient(to right, rgba(160, 148, 130, 0.22) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(160, 148, 130, 0.22) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+/* Wooden Kifuda (松竹錠・木札) button feel */
+.kifuda-btn {
+  background: linear-gradient(180deg, #ecd3a9 0%, #dab67e 100%);
+  border: 2px solid #7d4e24;
+  box-shadow: 0 2px 0 #5b3716, inset 0 1px 0 rgba(255, 250, 235, 0.7);
+  color: #35210e;
+  transition: transform 0.08s ease, box-shadow 0.08s ease, filter 0.12s ease;
+}
+
+.kifuda-btn:hover:not(:disabled) {
+  filter: brightness(1.04);
+}
+
+.kifuda-btn:active:not(:disabled) {
+  transform: translateY(1.5px);
+  box-shadow: 0 0.5px 0 #5b3716, inset 0 1px 0 rgba(255, 250, 235, 0.5);
+}
+
+.kifuda-btn-active {
+  background: linear-gradient(180deg, #214e7a 0%, #153454 100%);
+  border: 2px solid #0e2238;
+  box-shadow: 0 2px 0 #091727, inset 0 1px 0 rgba(255, 255, 255, 0.25);
+  color: #fff8e7;
+}
+
+/* Retro enamel plaque */
+.enamel-plaque {
+  background: linear-gradient(180deg, #fffdf7 0%, #f2e8d4 100%);
+  border: 2.5px solid #1a3b5d;
+  box-shadow: inset 0 0 0 2px #f2e8d4, inset 0 0 0 3.5px #1a3b5d, 0 2px 4px rgba(0, 0, 0, 0.14);
+}
+
+.enamel-badge-red {
+  background: linear-gradient(180deg, #c93b31 0%, #9f271f 100%);
+  border: 2px solid #6e1610;
+  box-shadow: 0 2px 0 #59110c, inset 0 1px 0 rgba(255, 255, 255, 0.3);
+  color: #fff8eb;
+}
+
+.enamel-badge-yellow {
+  background: linear-gradient(180deg, #ffd84a 0%, #efc016 100%);
+  border: 2px solid #8a6405;
+  box-shadow: 0 2px 0 #6b4d03, inset 0 1px 0 rgba(255, 255, 255, 0.65);
+  color: #3a2700;
+}
+
+/* Custom sleek scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #e7dfd1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #b59b78;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #8c6e4b;
+}
